@@ -1,0 +1,30 @@
+ENTRY(_start)
+
+MEMORY
+{
+    RAM (rwx) : ORIGIN = 0x00000000, LENGTH = 48K
+}
+
+SECTIONS
+{
+    .text : {
+        *(.text.start)
+        *(.text*)
+        *(.rodata*)
+    } > RAM
+
+    .data : {
+        *(.data*)
+        *(.sdata*)
+    } > RAM
+
+    .bss : {
+        __bss_start = .;
+        *(.bss*)
+        *(.sbss*)
+        *(COMMON)
+        __bss_end = .;
+    } > RAM
+
+    _stack_top = ORIGIN(RAM) + LENGTH(RAM) - 16;
+}
