@@ -7,7 +7,10 @@ The Powder Toy for the Analogue Pocket
 This is OpenFPGA port of The Powder Toy. 
 
 [The Powder Toy](https://powdertoy.co.uk/)
+
 [The Powder Toy's Github](https://github.com/The-Powder-Toy/The-Powder-Toy)
+
+
 ![enter image description here](https://i.imgur.com/Go8gGy1.png)
 
 
